@@ -1,0 +1,16 @@
+{
+  "mcp": {
+    "servers": {
+      "ruvn": {
+        "enabled": true,
+        "command": "npx",
+        "args": [
+          "-y",
+          "ruvn@latest",
+          "mcp",
+          "start"
+        ]
+      }
+    }
+  }
+}

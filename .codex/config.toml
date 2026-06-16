@@ -1,0 +1,3 @@
+[mcp_servers.ruvn]
+command = "npx"
+args = ["-y", "ruvn@latest", "mcp", "start"]

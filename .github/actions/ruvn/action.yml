@@ -1,0 +1,10 @@
+name: ruvn
+description: "Gamma-entrainment protocol research agent — compare modalities/dosing, grade evidence, verify signed session bundles (ruv-neural)"
+inputs:
+  task: { description: The task for the harness., required: true }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "Running ruvn (non-interactive)…"
+      env: { TASK: "${{ inputs.task }}" }

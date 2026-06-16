@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "trusted_extensions": [
+    {
+      "name": "ruvn",
+      "source": "npm:ruvn",
+      "allow": [
+        "mcp__ruvn__*"
+      ],
+      "deny": [
+        "Read(./.env)",
+        "Read(./.env.*)",
+        "Bash(rm:*)",
+        "Bash(git push:*)",
+        "Write(*)",
+        "Edit(*)"
+      ]
+    }
+  ]
+}

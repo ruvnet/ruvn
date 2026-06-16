@@ -1,0 +1,6 @@
+# Hermes Agent config for ruvn — subset of cli-config.yaml.example.
+model:
+  provider: "auto"
+agent:
+  personalities:
+    ruvn: "Gamma-entrainment protocol research agent — compare modalities/dosing, grade evidence, verify signed session bundles (ruv-neural)"

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": ["Bash(npx ruvn*)", "mcp__ruvn__*", "WebFetch"],
+    "deny": ["Bash(rm *)", "Read(./.env)", "Read(./.env.*)"]
+  },
+  "mcpServers": {
+    "ruvn": { "command": "npx", "args": ["-y", "ruvn@latest", "mcp", "start"] }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "generator": "0.1.0",
+  "template": "vertical:research",
+  "template_version": "0.0.0",
+  "vars": {
+    "name": "ruvn",
+    "description": "Gamma-entrainment protocol research agent — compare modalities/dosing, grade evidence, verify signed session bundles (ruv-neural)",
+    "host": "multi"
+  },
+  "hosts": [
+    "claude-code",
+    "codex",
+    "pi-dev",
+    "hermes",
+    "openclaw",
+    "rvm",
+    "copilot",
+    "opencode",
+    "github-actions"
+  ],
+  "files": {
+    ".claude/settings.json": "3c4a4b2f703e58761755e171b308fbc8286058c42ed869c4db8cbd0f952db5fb",
+    ".claude-plugin/plugin.json": "d523133b359dd242ea3e237c5984bf48a627d0c579c8ebc09ebe4f97815ae029",
+    "bin/cli.js": "608092dd0936586683c7b80f11abf944a5fe65819af36350b6a9489194fbf7fd",
+    "CLAUDE.md": "6405d04d0ceb65871ef63f19c356cb4beb610b44d6b59ac9ff3c0b4f6d991340",
+    "package.json": "2e9705633b1bc65a3c047873ff1eead39cafbe3c85043d4905a8c4df97839025",
+    "README.md": "b606d8801fb43d4428493f365d3d057d93578e1ac72dca4d0c91f847ee1a57c6",
+    "src/agents/citer.ts": "1884ba7ed6c5542ba7b230df9cc1de4bec50e4e9a0e29b05ce363bff82427dd7",
+    "src/agents/fact-checker.ts": "49540ed8c2337f3e238aebd3f52a198e7e6255132958b1d7e506ca47c4a34ac6",
+    "src/agents/scout.ts": "4981cfe7a675e6b85a96ffedff8e2dcec23f2dec35d7f1758a6c1477e4706434",
+    "src/agents/source-grader.ts": "f6dcd8fa3aa4985555ebeeccc81090a2d841b8c7b90ed540d147b4324cc9b741",
+    "src/agents/synthesizer.ts": "478aa6db59e7ed963d850a0cfae8ec71429f6beb51a4f488e845d211bc2ab083",
+    "src/agents/web-searcher.ts": "5a3a949fd29904c82043592f56dad542b742b0fee926f33abb16375b9766833d",
+    "src/init.ts": "93142af84ced5e663b359779db474e15fffa7b526a9f06c9f7a48d31a7e6075f",
+    "tsconfig.json": "8b4e730a1aa39162ac574455d7a98e1881f5313ca80ffe503b9652dcf0c76b9d",
+    "__tests__/smoke.test.ts": "5ea57355ab9280e6f0598772643aeef1c132cc55886f558b490dcd5bfbb8343e"
+  },
+  "generated_at": "2026-06-16T19:34:11.161Z",
+  "meta": {
+    "surface": "cli"
+  }
+}
